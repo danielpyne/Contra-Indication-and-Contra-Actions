@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contra-Indications & Contra-Actions for Hair Apprentices</title>
+<style>
+  :root{
+    --fg:#111; --bg:#ffffff; --muted:#555; --border:#dcdcdc;
+    --p1:#E7F2FF; --p2:#FFF7D9; --p3:#F2E9FF; --p4:#EAF7F1; --p5:#FFECEE;
+    --radius:14px; --gap:14px;
+  }
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:Perpetua, Georgia, serif; line-height:1.6;
+  }
+  h1,h2,h3{
+    font-family:"Alta-Regular", Georgia, serif;
+    font-weight:400; margin:0 0 6px 0;
+  }
+  .wrap{
+    width:min(1000px,100%); margin:0 auto; padding:16px; display:grid; gap:var(--gap);
+  }
+  .panel{
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    background:#fff;
+    padding:14px;
+  }
+  .muted{color:var(--muted); font-size:14px;}
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:var(--gap);
+  }
+  .card{
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:12px;
+    background:var(--p1);
+  }
+  .card.p2{background:var(--p2);}
+  .card.p3{background:var(--p3);}
+  .card.p4{background:var(--p4);}
+  .card.p5{background:var(--p5);}
+  .tabs{
+    display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px;
+  }
+  .tab{
+    padding:8px 12px;
+    border-radius:999px;
+    border:1px solid var(--border);
+    background:#fafafa;
+    cursor:pointer;
+    font-size:14px;
+  }
+  .tab.active{
+    background:#fff;
+    border-color:#9fbcd4;
+  }
+  .view{display:none;}
+  .view.active{display:block;}
+  .chip{
+    display:inline-block;
+    margin:4px 4px 4px 0;
+    padding:6px 10px;
+    border-radius:999px;
+    border:1px solid var(--border);
+    background:#fff;
+    font-size:13px;
+    cursor:pointer;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="panel">
+    <h1>Contra-Indications & Contra-Actions</h1>
+    <p class="muted">A simple guide for hairdressing apprentices — what they are, common examples, and what to do.</p>
+  </header>
+
+  <section class="panel">
+    <div class="tabs">
+      <div class="tab active" data-target="#v-meanings">Meanings</div>
+      <div class="tab" data-target="#v-examples">Common Examples</div>
+      <div class="tab" data-target="#v-actions">What To Do</div>
+      <div class="tab" data-target="#v-scenarios">Scenario Trainer</div>
+      <div class="tab" data-target="#v-summary">Key Reminders</div>
+    </div>
+
+    <div id="v-meanings" class="view active">
+      <div class="cards">
+        <div class="card p1">
+          <h3>Contra-indications</h3>
+          <p>Conditions that mean you **must not** or **should adapt** a service because it could be unsafe, spread infection or make a condition worse.</p>
+        </div>
+        <div class="card p3">
+          <h3>Contra-actions</h3>
+          <p>Negative reactions that happen **during or after** a service, such as burning, redness or swelling. You must act quickly and safely.</p>
+        </div>
+        <div class="card p2">
+          <h3>Why they matter</h3>
+          <p>Spotting them protects the client, you and the salon. It links to health & safety law, salon policy and professional standards.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="v-examples" class="view">
+      <div class="cards">
+        <div class="card p4">
+          <h3>Contra-indications – before service</h3>
+          <ul>
+            <li>Visible infections (ringworm, impetigo, severe folliculitis)</li>
+            <li>Head lice or other infestations</li>
+            <li>Broken skin, cuts, recent wounds or bruising</li>
+            <li>Severe dandruff or inflamed scalp conditions</li>
+            <li>Unexplained lumps, swelling or pain</li>
+            <li>Known allergies to products to be used</li>
+          </ul>
+        </div>
+        <div class="card p5">
+          <h3>Contra-actions – during/after service</h3>
+          <ul>
+            <li>Burning, stinging or excessive heat on the scalp</li>
+            <li>Redness, rash or hives</li>
+            <li>Swelling around eyes, lips or scalp</li>
+            <li>Difficulty breathing or feeling faint (emergency)</li>
+            <li>Unexpected hair breakage or shedding</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="v-actions" class="view">
+      <div class="cards">
+        <div class="card p1">
+          <h3>If you see a contra-indication</h3>
+          <ul>
+            <li>Do not start the service.</li>
+            <li>Describe what you see; do not diagnose.</li>
+            <li>Explain calmly that it is not safe to continue.</li>
+            <li>Suggest they seek advice from a GP, pharmacist or other appropriate professional.</li>
+            <li>Inform your supervisor and record on the consultation form.</li>
+          </ul>
+        </div>
+        <div class="card p4">
+          <h3>If a contra-action occurs</h3>
+          <ul>
+            <li>Stop the service immediately.</li>
+            <li>Rinse with cool, clean water where appropriate.</li>
+            <li>Follow salon first-aid procedure.</li>
+            <li>Call for help if serious (e.g. breathing difficulty).</li>
+            <li>Record what happened and products used; report according to policy.</li>
+          </ul>
+        </div>
+        <div class="card p2">
+          <h3>Professional communication</h3>
+          <p class="muted">Stay calm, be respectful and keep the client informed. Focus on safety and your duty of care rather than using medical labels.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="v-scenarios" class="view">
+      <h3>Scenario trainer</h3>
+      <p class="muted">Tap an answer to see if it’s appropriate.</p>
+
+      <p><strong>1.</strong> You notice red, weeping patches on the scalp before shampooing.</p>
+      <span class="chip scen" data-id="1" data-a="correct">Do not start; advise medical advice and inform your supervisor.</span>
+      <span class="chip scen" data-id="1" data-a="wrong">Cover with towel and continue as normal.</span>
+      <p id="out1" class="muted"></p>
+
+      <p><strong>2.</strong> During shampoo, the client says “my scalp is burning”.</p>
+      <span class="chip scen" data-id="2" data-a="correct">Stop, rinse thoroughly and check for reaction.</span>
+      <span class="chip scen" data-id="2" data-a="wrong">Tell them it will pass and keep going.</span>
+      <p id="out2" class="muted"></p>
+
+      <p><strong>3.</strong> You spot live head lice.</p>
+      <span class="chip scen" data-id="3" data-a="correct">Stop, explain politely and recommend appropriate treatment at home.</span>
+      <span class="chip scen" data-id="3" data-a="wrong">Continue but avoid mentioning it to avoid embarrassment.</span>
+      <p id="out3" class="muted"></p>
+    </div>
+
+    <div id="v-summary" class="view">
+      <div class="cards">
+        <div class="card p3">
+          <h3>Key reminders for apprentices</h3>
+          <ul>
+            <li>Always check the scalp and hair during consultation.</li>
+            <li>Ask about allergies, recent reactions and medical conditions relevant to the service.</li>
+            <li>When in doubt, stop and ask your supervisor.</li>
+            <li>Record everything clearly on the consultation form.</li>
+            <li>Follow salon policy and legal requirements at all times.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+// Tabs
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    tab.classList.add('active');
+    document.querySelector(tab.dataset.target).classList.add('active');
+  });
+});
+
+// Scenario trainer
+document.querySelectorAll('.scen').forEach(chip => {
+  chip.addEventListener('click', () => {
+    const id = chip.dataset.id;
+    const a = chip.dataset.a;
+    const out = document.getElementById('out' + id);
+    if(a === 'correct'){
+      out.textContent = '✅ Correct — this keeps the client safe and follows good salon practice.';
+    } else {
+      out.textContent = '❌ Not appropriate — remember to stop, prioritise safety and follow salon procedure.';
+    }
+  });
+});
+</script>
+</body>
+</html>
